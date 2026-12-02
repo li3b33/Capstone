@@ -89,13 +89,7 @@ function Home() {
           <div className="modal-content" onClick={(e) => e.stopPropagation()} role="button" tabIndex={0} onKeyDown={(e) => e.stopPropagation()} style={{ maxWidth: '700px', backgroundColor: '#FDFBF7' }}>
             <button className="modal-close" onClick={() => setNoticiaSeleccionada(null)}>×</button>
             
-            {obtenerUrlImagen(noticiaSeleccionada.imagen_url) && (
-              <img 
-                src={obtenerUrlImagen(noticiaSeleccionada.imagen_url)} 
-                alt={noticiaSeleccionada.titulo} 
-                style={{ width: '100%', maxHeight: '350px', objectFit: 'cover', borderRadius: '8px', marginBottom: '1.5rem' }} 
-              />
-            )}
+            
             
             <h2 style={{ color: 'var(--primary-hover)', marginBottom: '0.5rem' }}>{noticiaSeleccionada.titulo}</h2>
             <p style={{ color: '#6b7280', fontSize: '0.9rem', marginBottom: '1.5rem', borderBottom: '1px solid #D1D5DB', paddingBottom: '1rem' }}>
